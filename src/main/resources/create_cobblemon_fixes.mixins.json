@@ -3,6 +3,6 @@
   "minVersion": "0.8",
   "package": "com.karsteski.create_cobblemon_fixes.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["ProximityPCLinkMixin", "PastureLinkManagerMixin"],
+  "mixins": ["ProximityPCLinkMixin", "PastureLinkManagerMixin", "PasturePlacementMixin", "PastureTetherMixin"],
   "injectors": { "defaultRequire": 1 }
 }

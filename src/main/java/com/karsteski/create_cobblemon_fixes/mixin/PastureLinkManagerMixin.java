@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 public abstract class PastureLinkManagerMixin {
     // The function is static because the Cobblemon's Kotlin method getLinkByPlayer() is static
     // Note that the BlockPos passed in comes from the closerToCenterThan() call that we are redirecting, which is called on a BlockPos
-    // The ServerPlayer parameter is captured from the enclosing function, getLinkByPlayer()
+    // The ServerPlayer parameter is captured from the enclosing function's parameters, getLinkByPlayer()
     @Redirect(method = "getLinkByPlayer(Lnet/minecraft/server/level/ServerPlayer;)Lcom/cobblemon/mod/common/api/pasture/PastureLink;",
             at = @At(value = "INVOKE", target = "Lnet/minecraft/core/BlockPos;closerToCenterThan(Lnet/minecraft/core/Position;D)Z"),
             require = 1, expect = 1, allow = 1)
