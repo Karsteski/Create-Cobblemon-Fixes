@@ -21,5 +21,4 @@ public abstract class PastureLinkManagerMixin {
     {
         return SableCompanion.INSTANCE.distanceSquaredWithSubLevels(player.level(), pasturePosition.getCenter(), playerPosition) < range * range;
     }
-
 }

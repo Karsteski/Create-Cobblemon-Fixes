@@ -13,10 +13,10 @@ import net.neoforged.fml.ModContainer;
 public class CreateCobblemonFixes {
     // Define mod id in a common place for everything to reference
     public static final String MODID = "create_cobblemon_fixes";
+
     // Directly reference a slf4j logger
     public static final Logger LOGGER = LogUtils.getLogger();
 
-    // The constructor for the mod class is the first code that is run when your mod is loaded.
     // FML will recognize some parameter types like IEventBus or ModContainer and pass them in automatically.
     public CreateCobblemonFixes(IEventBus modEventBus, ModContainer modContainer) {
     }
